@@ -1,0 +1,10 @@
+target/
+test-output/
+html_reports/
+logs/
+.settings/
+.classpath
+.project
+bin/
+*.class
+sc/
